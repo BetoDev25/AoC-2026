@@ -1,0 +1,38 @@
+package main
+
+import (
+	"flag"
+	"fmt"
+	"os"
+)
+
+func main() {
+	day := flag.Int("day", 1, "which day to test")
+	sample := flag.Bool("sample", false, "use the sample instead")
+	flag.Parse()
+
+	var path string
+	if *sample {
+		path = fmt.Sprintf("input/day%d_sample.txt", *day)
+	} else {
+		path = fmt.Sprintf("input/day%d.txt", *day)
+	}
+
+	raw, err := ReadFile(path)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "error reading %s: %v\n", path, err)
+		os.Exit(1)
+	}
+
+	switch *day {
+		case 1:
+			day1(raw)
+		case 2:
+			//day2(raw)
+		case 3:
+			//day3(raw)
+		default:
+			fmt.Fprintf(os.Stderr, "no implementation for day %d\n", *day)
+			os.Exit(1)
+	}
+}
