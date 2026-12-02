@@ -28,7 +28,7 @@ func main() {
 		case 1:
 			day1(raw)
 		case 2:
-			//day2(raw)
+			day2(raw)
 		case 3:
 			//day3(raw)
 		default:
