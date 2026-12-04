@@ -7,6 +7,7 @@ import (
 )
 
 func main() {
+	// go run . -day x -sample
 	day := flag.Int("day", 1, "which day to test")
 	sample := flag.Bool("sample", false, "use the sample instead")
 	flag.Parse()
@@ -30,7 +31,7 @@ func main() {
 		case 2:
 			day2(raw)
 		case 3:
-			//day3(raw)
+			day3(raw)
 		default:
 			fmt.Fprintf(os.Stderr, "no implementation for day %d\n", *day)
 			os.Exit(1)
