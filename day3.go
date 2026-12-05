@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 	"strings"
-	"math"
+	_"math"
 )
 
 func day3(raw string) {
@@ -50,7 +50,8 @@ func findSquare(row, col, distance int, grid [][]rune) bool {
 }
 
 func distanceFormula(x1, y1, x2, y2 int) int {
-	dx := float64(x2 - x1)
-	dy := float64(y2 - y1)
-	return math.Sqrt(dx*dx + dy*dy)
+	//dx := float64(x2 - x1)
+	//dy := float64(y2 - y1)
+	//return math.Sqrt(dx*dx + dy*dy)
+	return 0
 }
