@@ -40,6 +40,8 @@ func main() {
 			day6(raw)
 		case 7:
 			day7(raw)
+		case 8:
+			day8(raw)
 		default:
 			fmt.Fprintf(os.Stderr, "no implementation for day %d\n", *day)
 			os.Exit(1)
